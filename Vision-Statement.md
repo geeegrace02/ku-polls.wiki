@@ -1,5 +1,3 @@
-# Vision Statement
-
 A Vision Statement helps everyone involved in a project form a shared understanding of the project's goal, who is affected by the project, what it will produce, and desired outcomes. A Vision often includes a business case. A good vision statement is visual -- it includes a mock-up or illustrations of the intended software.
 
 There is lots of advice on the Internet for how to write a Vision Statement, but the advise varies a lot!
