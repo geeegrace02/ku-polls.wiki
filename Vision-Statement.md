@@ -1,14 +1,14 @@
-A Vision Statement helps everyone involved in a project form a shared understanding of the project's goal, who is affected by the project, what it will produce, and desired outcomes. A Vision often includes a business case. A good vision statement is visual -- it includes a mock-up or illustrations of the intended software.
+> A Vision Statement helps everyone involved in a project form a shared understanding of the project's goal, who is affected by the project, what it will produce, and desired outcomes. A Vision often includes a business case. A good vision statement is visual -- it includes a mock-up or illustrations of the intended software.
 
-There is lots of advice on the Internet for how to write a Vision Statement, but the advise varies a lot!
+> There is lots of advice on the Internet for how to write a Vision Statement, but the advise varies a lot!
 
-Some software projects favor a short vision statement based on a template such as [this one](https://www.atlascode.com/blog/creating-a-software-product-vision-statement/). This format lacks details and I think is insufficient.
+> Some software projects favor a short vision statement based on a template such as [this one](https://www.atlascode.com/blog/creating-a-software-product-vision-statement/). This format lacks details and I think is insufficient.
 
-Many projects write a longer, more detailed vision including background, a business case, and details of the envisioned product. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+> Many projects write a longer, more detailed vision including background, a business case, and details of the envisioned product. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
 
-Why is a Vision Important?
+> Why is a Vision Important?
 
-If you don't know where you want to go, then any road will take you there.
+> If you don't know where you want to go, then any road will take you there.
 
 ## Background
 KU staff and students often want to conduct polls or surveys within KU, or within a unit or organization at KU. The polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas, but they aren't critical (like voting for a representative).
@@ -38,10 +38,10 @@ Google Forms is clumsy and a returning visitor cannot see his previously submitt
 SurveyMonkey has limits on free forms, including a limit of 10 questions and limit on number of responses.
 
 ## Main Features
-An authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-Authenticated users can submit a response to any poll question during the polling period.
-A user can revisit a poll page to view his/her response, and can change it during the polling period.
-No responses or change to a response are allowed after a poll's end date.
-Poll questions are not visible before a poll's starting date.
-Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll.
-Voting may be restricted to people with a KU login.
+1. An authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
+2. Authenticated users can submit a response to any poll question during the polling period.
+3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
+4. No responses or change to a response are allowed after a poll's end date.
+5. Poll questions are not visible before a poll's starting date.
+6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll.
+7. Voting may be restricted to people with a KU login.
