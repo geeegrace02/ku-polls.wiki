@@ -1,12 +1,10 @@
-#Iteration 1 Plan
-
-##Goal
+## Goal
 Develop a functional web app for displaying poll questions, enabling user voting, and ensuring data persistence.
 
-##Milestone
+## Milestone
 Achieve a fully working web app that allows users to view and vote on polls, with data persistence across restarts.
 
-##Features
+## Features
 
 1. Display Recent Polls
    - Show the most recent poll questions to users.
