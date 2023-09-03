@@ -1,3 +1,10 @@
-KU staff and students often want to conduct polls or surveys within KU, or within a unit or organization at KU. The polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas, but they aren't critical (like voting for a representative).
-
-The most common poll/survey questions are multiple choice, where the poll taker selects a choice from a list of choices.
+1. The application must display a list of the most recent poll questions.
+2. Each poll question in the list must be clickable, leading to a detail page.
+3. Users should be able to select a poll question from the list and cast their votes.
+4. The application must record and track user votes accurately.
+5. After voting, users must see the total vote count for each choice in the poll.
+6. Polls must have a publication date and be visible only on or after that date.
+7. All poll questions and responses should be stored in a database.
+8. The admin interface must allow administrators to manage poll questions and choices (add, edit, delete).
+9. The requirements must be clear, consistent, complete, feasible, necessary, unambiguous, singular (one requirement is one thing), and testable.
+10. Requirements should be written as complete sentences with clear, correct English.
