@@ -9,7 +9,7 @@ Achieve a fully working web app that allows users to view and vote on polls, wit
 1. Display Recent Polls
    - Show the most recent poll questions to users.
 
-2. Poll Question Detail Page**
+2. Poll Question Detail Page
    - Enable users to view detailed poll question information and choices.
 
 3. User Voting
