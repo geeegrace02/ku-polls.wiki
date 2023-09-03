@@ -27,7 +27,7 @@ Achieve a fully working web app that allows users to view and vote on polls, wit
 7. Admin Interface
    - Enable admin users to manage poll questions and choices.
 
-##Acceptance Criteria
+## Acceptance Criteria
 
 1. Display Recent Polls
    - Users can view a page listing recent poll questions.
