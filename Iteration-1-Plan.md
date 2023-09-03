@@ -53,4 +53,4 @@ Achieve a fully working web app that allows users to view and vote on polls, wit
    - Admins can add, edit, or delete poll questions and choices through the interface.
 
 ## Tasks
-This concise plan : [Project Board for Iteration 1](https://github.com/users/geeegrace02/projects/1)outlines the development objectives for Iteration 1, making it easier to track progress and achieve the desired functionality.
+This concise plan : [Project Board for Iteration 1](https://github.com/users/geeegrace02/projects/1) outlines the development objectives for Iteration 1, making it easier to track progress and achieve the desired functionality.
