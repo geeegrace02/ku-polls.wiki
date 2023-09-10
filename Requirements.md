@@ -8,3 +8,8 @@
 8. The admin interface must allow administrators to manage poll questions and choices (add, edit, delete).
 9. The requirements must be clear, consistent, complete, feasible, necessary, unambiguous, singular (one requirement is one thing), and testable.
 10. Requirements should be written as complete sentences with clear, correct English.
+11. Only authenticated users should have access to certain features, such as creating new polls and accessing the admin interface for poll management.
+12. After a user casts their vote on a poll, the application must provide clear and informative feedback indicating the success of their vote.
+13. If a user attempts to vote on the same poll multiple times, they should receive an error message.
+14. Polls must support advanced date handling, allowing for scheduling of publication and expiration dates.
+15. The database schema must be optimized to efficiently handle the storage and retrieval of a large number of polls and user responses.
