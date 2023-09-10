@@ -14,6 +14,12 @@ The application follows a four-week iterative development cycle. Each week begin
 |           | Implement publication dates for polls, making them visible only when appropriate.|
 |           | Store poll questions and responses in a database.|
 |           | Provide admin interface for adding and modifying polls. |
+|     2     | Implement user authentication to differentiate between visitors and authenticated users. |
+|           | Ensure that only authenticated users can access the admin interface for managing polls.|
+|           | Provide feedback messages to users after they vote on a poll, indicating the success of their vote..|
+|           | Display an error message if a user tries to vote on a poll more than once.|
+|           | Enhance the display of poll results to visualize the distribution of votes for each choice.|
+|           | Implement more advanced date handling for polls, such as allowing polls to be scheduled for future publication and expiration.|
 
 
 ### Milestones
@@ -22,6 +28,10 @@ The application follows a four-week iterative development cycle. Each week begin
 |:---------:|-----------|
 |     1     | Application displays active polls and allows voting. |
 |           | Total "votes" for each choice in a poll are shown with persistent results. |
+|     2     | User authentication is in place for poll creation and admin access. |
+|           | Users receive clear feedback after voting. |
+|           | Poll results are displayed using charts or graphs. |
+|           | The database can efficiently handle a growing number of polls. |
 
 ## Technology and Tools
 
