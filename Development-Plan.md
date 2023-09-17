@@ -20,6 +20,10 @@ The application follows a four-week iterative development cycle. Each week begin
 |           | Display an error message if a user tries to vote on a poll more than once.|
 |           | Enhance the display of poll results to visualize the distribution of votes for each choice.|
 |           | Implement more advanced date handling for polls, such as allowing polls to be scheduled for future publication and expiration.|
+|     3     | Display the user's previous choice when revisiting a poll they've voted on.|
+|           | Implement a login and logout system.|
+|           | Provide a common header or sidebar with "Login" and "Logout" links on all pages.|
+|           | Ensure that authenticated users get only 1 vote per poll.|
 
 
 ### Milestones
@@ -32,6 +36,10 @@ The application follows a four-week iterative development cycle. Each week begin
 |           | Users receive clear feedback after voting. |
 |           | Poll results are displayed using charts or graphs. |
 |           | The database can efficiently handle a growing number of polls. |
+|     3     | The user's previous choice is displayed when revisiting a poll they've voted on. |
+|           | Authentication system with "Login" and "Logout" links is functional. |
+|           | Authenticated users are restricted to one vote per poll. |
+
 
 ## Technology and Tools
 
