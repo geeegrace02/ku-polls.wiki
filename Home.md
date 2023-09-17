@@ -5,6 +5,7 @@
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[Domain Model]]
 
 ## Iteration Plan
 
