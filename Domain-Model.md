@@ -1,9 +1,8 @@
-![Iteration3 Domain Model](https://drive.google.com/file/d/1UQTa9w2IIwJcekjrmomfJ4y1ErpsERN4/view?usp=sharing)
-
-
 # Domain Model
 
-### **User (django.contrib.auth User)**
+![Iteration 3 Domain Model](https://github.com/geeegrace02/ku-polls/blob/iteration3/Iteration3.drawio.png)
+
+1. ### **User (django.contrib.auth User)**
 
 _Attributes:_
 
@@ -19,7 +18,7 @@ The User class is provided by Django's authentication system and represents regi
 
 
 
-### **Vote**
+2. ### **Vote**
 
 _Attributes:_
 
@@ -31,7 +30,7 @@ _Description:_
 The Vote class represents a user's vote for a specific choice in a poll. It establishes a relationship between a `User` and a `Choice.`
 
 
-### **Choice**
+3. ### **Choice**
 
 _Attributes:_
 
@@ -44,7 +43,7 @@ _Description:_
 The Choice class represents an option within a poll question. It includes attributes like `choice_text`, `question`, and `votes` to keep track of the text of the choice, the associated question, and the number of votes it has received.
 
 
-### **Question**
+4. ### **Question**
 
 _Attributes:_
 
@@ -60,7 +59,7 @@ The Question class represents a poll question. It contains attributes like `ques
 
 ## **Explanation**
 
-* In this iteration, we have introduced the Vote class to represent user votes for choices in polls.
+* In this iteration introduced the Vote class to represent user votes for choices in polls.
 * Each Vote is associated with a User and a Choice, establishing the relationship between users and their votes.
 * The Choice class is extended with a votes attribute to track the number of votes each choice receives.
 * The Question class remains central and contains a set of choices (choice_set), which allows multiple choices to be associated with each question.
